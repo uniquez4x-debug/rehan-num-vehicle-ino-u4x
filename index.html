@@ -1,0 +1,2524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REHAN MALIK LOOCKUP U4X PRO</title>
+    <style>
+        /* ===== ORIGINAL DESIGN (PURA PURANA LOOK) ===== */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --bg-primary: #07080f;
+            --bg-card: rgba(12, 16, 30, 0.85);
+            --border-glass: rgba(255, 255, 255, 0.06);
+            --shadow-glass: 0 8px 32px rgba(0, 0, 0, 0.7);
+            --neon-blue: #4f8cf7;
+            --neon-purple: #a855f7;
+            --neon-green: #4ade80;
+            --neon-red: #f87171;
+            --neon-pink: #ec4899;
+            --text-primary: #f0f4ff;
+            --text-secondary: #a0b4d0;
+            --text-muted: #6a7a94;
+            --font-mono: 'Courier New', monospace;
+        }
+
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background: var(--bg-primary);
+            background-image:
+                radial-gradient(ellipse at 10% 20%, rgba(79, 140, 247, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at 90% 80%, rgba(168, 85, 247, 0.08) 0%, transparent 50%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        ::-webkit-scrollbar {
+            width: 5px;
+            height: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--neon-purple);
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--neon-blue);
+        }
+
+        .app-container {
+            width: 100%;
+            max-width: 980px;
+            background: var(--bg-card);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid var(--border-glass);
+            border-radius: 32px;
+            box-shadow: var(--shadow-glass), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+            padding: 30px 32px 24px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .app-container::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 40%, rgba(79, 140, 247, 0.03) 0%, transparent 60%),
+                radial-gradient(circle at 70% 60%, rgba(168, 85, 247, 0.03) 0%, transparent 60%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .app-container>* {
+            position: relative;
+            z-index: 1;
+        }
+
+        .app-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px 18px;
+            padding-bottom: 18px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+            margin-bottom: 22px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo-icon {
+            font-size: 2.2rem;
+            line-height: 1;
+            filter: drop-shadow(0 0 16px rgba(79, 140, 247, 0.25));
+            animation: pulseGlow 3s infinite alternate;
+        }
+
+        @keyframes pulseGlow {
+            0% {
+                filter: drop-shadow(0 0 12px rgba(79, 140, 247, 0.2));
+            }
+            100% {
+                filter: drop-shadow(0 0 24px rgba(168, 85, 247, 0.4));
+            }
+        }
+
+        .logo-text {
+            font-size: 1.4rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple), var(--neon-pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.2px;
+        }
+
+        .logo-text span {
+            font-weight: 300;
+            -webkit-text-fill-color: var(--text-secondary);
+            background: none;
+            font-size: 0.85rem;
+            margin-left: 4px;
+        }
+
+        /* ===== PROXY BAR HATAA DI (कोई नहीं दिखेगा) ===== */
+
+        .tabs {
+            display: flex;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 16px;
+            padding: 4px;
+            margin-bottom: 26px;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(6px);
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 12px 20px;
+            border: none;
+            background: transparent;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            font-weight: 600;
+            border-radius: 13px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            letter-spacing: 0.3px;
+            font-family: inherit;
+            position: relative;
+        }
+
+        .tab-btn:hover {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.04);
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, rgba(79, 140, 247, 0.20), rgba(168, 85, 247, 0.20));
+            color: #fff;
+            box-shadow: 0 0 30px rgba(79, 140, 247, 0.05);
+        }
+
+        .tab-btn .icon {
+            font-size: 2rem;
+            width: auto;
+            height: auto;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 0;
+            background: transparent;
+            border: 0;
+            box-shadow: none;
+            filter: drop-shadow(0 0 10px rgba(79, 140, 247, 0.28)) saturate(1.18) brightness(1.18);
+            transition: transform 0.3s ease, filter 0.3s ease;
+        }
+
+        .tab-btn.active .icon {
+            background: transparent;
+            border: 0;
+            box-shadow: none;
+            transform: scale(1.12);
+            filter: drop-shadow(0 0 15px rgba(168, 85, 247, 0.42)) saturate(1.22) brightness(1.2);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeSlide 0.35s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeSlide {
+            0% {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .search-bar {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+        }
+
+        .search-bar input {
+            flex: 1;
+            min-width: 200px;
+            padding: 14px 22px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            color: var(--text-primary);
+            font-size: 1rem;
+            outline: none;
+            transition: all 0.3s ease;
+            font-family: var(--font-mono);
+            letter-spacing: 0.3px;
+        }
+
+        .search-bar input::placeholder {
+            color: var(--text-muted);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            letter-spacing: 0px;
+            font-weight: 300;
+        }
+
+        .search-bar input:focus {
+            border-color: var(--neon-blue);
+            box-shadow: 0 0 0 4px rgba(79, 140, 247, 0.10), 0 0 20px rgba(79, 140, 247, 0.05);
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .search-bar .search-btn {
+            padding: 14px 32px;
+            border: none;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--neon-blue), var(--neon-purple));
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-family: inherit;
+            white-space: nowrap;
+            box-shadow: 0 4px 24px rgba(79, 140, 247, 0.25);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .search-bar .search-btn::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.1), transparent 60%);
+            opacity: 0;
+            transition: opacity 0.4s;
+            pointer-events: none;
+        }
+
+        .search-bar .search-btn:hover::after {
+            opacity: 1;
+        }
+
+        .search-bar .search-btn:hover {
+            transform: translateY(-2px) scale(1.02);
+            box-shadow: 0 8px 36px rgba(79, 140, 247, 0.35);
+        }
+
+        .search-bar .search-btn:active {
+            transform: scale(0.97);
+        }
+
+        .search-bar .search-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none !important;
+            box-shadow: none;
+        }
+
+        .results-card {
+            background: linear-gradient(145deg, rgba(24, 31, 56, 0.72), rgba(17, 22, 40, 0.62));
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(120, 150, 255, 0.14);
+            border-radius: 22px;
+            padding: 26px 28px;
+            min-height: 240px;
+            transition: all 0.3s ease;
+            position: relative;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07),
+                        0 14px 45px rgba(0, 0, 0, 0.22),
+                        0 0 35px rgba(79, 140, 247, 0.045);
+        }
+
+        .results-card .empty-state {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 38px 20px 26px;
+            color: var(--text-muted);
+            text-align: center;
+            gap: 14px;
+            background: transparent;
+        }
+
+        .results-card .empty-state .big-icon {
+            font-size: 5rem;
+            opacity: 1;
+            filter: drop-shadow(0 0 22px rgba(79, 140, 247, 0.32)) saturate(1.3) brightness(1.08);
+            transition: all 0.3s;
+            background: transparent;
+            border: 0;
+            box-shadow: none;
+        }
+
+        .results-card .empty-state:hover .big-icon {
+            transform: translateY(-3px) scale(1.04);
+            filter: drop-shadow(0 0 25px rgba(168, 85, 247, 0.38)) saturate(1.25);
+        }
+
+        .results-card .empty-state p {
+            font-size: 0.95rem;
+            max-width: 340px;
+            line-height: 1.6;
+            color: var(--text-secondary);
+        }
+
+        .result-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px 36px;
+        }
+
+        @media (max-width: 600px) {
+            .result-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+        }
+
+        .result-item {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+        }
+
+        .result-item .label {
+            font-size: 0.65rem;
+            text-transform: uppercase;
+            letter-spacing: 0.9px;
+            color: var(--text-muted);
+            font-weight: 600;
+            opacity: 0.7;
+        }
+
+        .result-item .value {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            word-break: break-word;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .result-item .value .badge {
+            font-size: 0.6rem;
+            font-weight: 700;
+            padding: 2px 14px;
+            border-radius: 40px;
+            letter-spacing: 0.4px;
+            text-transform: uppercase;
+        }
+
+        .badge.valid {
+            background: rgba(74, 222, 128, 0.12);
+            color: var(--neon-green);
+            border: 1px solid rgba(74, 222, 128, 0.15);
+            box-shadow: 0 0 12px rgba(74, 222, 128, 0.05);
+        }
+
+        .badge.expired {
+            background: rgba(248, 113, 113, 0.12);
+            color: var(--neon-red);
+            border: 1px solid rgba(248, 113, 113, 0.15);
+        }
+
+        .badge.proxy {
+            background: rgba(79, 140, 247, 0.12);
+            color: var(--neon-blue);
+            border: 1px solid rgba(79, 140, 247, 0.15);
+            font-size: 0.55rem;
+        }
+
+        .status-banner {
+            grid-column: 1 / -1;
+            padding: 12px 18px;
+            border-radius: 12px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.9rem;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .status-banner.success {
+            background: rgba(74, 222, 128, 0.06);
+            border: 1px solid rgba(74, 222, 128, 0.10);
+            color: var(--neon-green);
+        }
+
+        .status-banner.error {
+            background: rgba(248, 113, 113, 0.06);
+            border: 1px solid rgba(248, 113, 113, 0.10);
+            color: var(--neon-red);
+        }
+
+        .status-banner .spinner {
+            display: inline-block;
+            width: 22px;
+            height: 22px;
+            border: 2px solid rgba(255, 255, 255, 0.08);
+            border-top-color: var(--neon-blue);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .copy-all-btn {
+            padding: 8px 20px;
+            border: 1px solid var(--neon-green);
+            border-radius: 10px;
+            background: transparent;
+            color: var(--neon-green);
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .copy-all-btn:hover {
+            background: rgba(74, 222, 128, 0.10);
+            box-shadow: 0 0 20px rgba(74, 222, 128, 0.10);
+        }
+
+        .retry-btn {
+            padding: 8px 20px;
+            border: 1px solid var(--neon-blue);
+            border-radius: 10px;
+            background: transparent;
+            color: var(--neon-blue);
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-family: inherit;
+        }
+
+        .retry-btn:hover {
+            background: rgba(79, 140, 247, 0.10);
+            box-shadow: 0 0 20px rgba(79, 140, 247, 0.10);
+        }
+
+        .result-item .value .masked {
+            font-family: var(--font-mono);
+            letter-spacing: 1px;
+            color: var(--text-secondary);
+        }
+
+        .custom-context {
+            position: fixed;
+            background: rgba(10, 12, 26, 0.96);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 6px 0;
+            min-width: 230px;
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.03);
+            z-index: 99999;
+            display: none;
+            animation: contextFade 0.1s ease;
+        }
+
+        @keyframes contextFade {
+            0% {
+                opacity: 0;
+                transform: scale(0.95) translateY(-4px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .custom-context .ctx-item {
+            padding: 10px 22px;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: all 0.15s ease;
+            border-left: 3px solid transparent;
+            font-family: inherit;
+        }
+
+        .custom-context .ctx-item:hover {
+            background: rgba(79, 140, 247, 0.06);
+            border-left-color: var(--neon-blue);
+        }
+
+        .custom-context .ctx-item .ctx-icon {
+            font-size: 1.1rem;
+            opacity: 0.7;
+        }
+
+        .custom-context .ctx-item .ctx-shortcut {
+            margin-left: auto;
+            font-size: 0.7rem;
+            color: var(--text-muted);
+            font-weight: 400;
+            background: rgba(255, 255, 255, 0.04);
+            padding: 2px 8px;
+            border-radius: 6px;
+        }
+
+        .custom-context .ctx-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.04);
+            margin: 4px 16px;
+        }
+
+        .custom-context .ctx-brand {
+            padding: 8px 22px 6px;
+            font-size: 0.6rem;
+            color: var(--text-muted);
+            letter-spacing: 0.6px;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+            margin-top: 4px;
+            display: flex;
+            justify-content: space-between;
+            text-transform: uppercase;
+        }
+
+        .custom-context .ctx-brand span {
+            color: var(--neon-purple);
+            font-weight: 600;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: rgba(10, 12, 26, 0.94);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 16px 28px;
+            color: var(--text-primary);
+            font-size: 0.9rem;
+            font-weight: 500;
+            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.6);
+            z-index: 999999;
+            transform: translateY(120px);
+            opacity: 0;
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            pointer-events: none;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            max-width: 90vw;
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        .toast .toast-icon {
+            font-size: 1.4rem;
+        }
+
+        .toast.info .toast-icon {
+            color: var(--neon-blue);
+        }
+        .toast.success .toast-icon {
+            color: var(--neon-green);
+        }
+        .toast.error .toast-icon {
+            color: var(--neon-red);
+        }
+        .toast.warning .toast-icon {
+            color: #fbbf24;
+        }
+
+
+        /* ===== BIG RESULT DEVELOPER PANEL ===== */
+        .result-developer {
+            margin-top: 22px;
+            padding: 22px 16px 18px;
+            border-top: 1px solid rgba(255,255,255,0.07);
+            border-radius: 18px;
+            text-align: center;
+            background: linear-gradient(145deg, rgba(79,140,247,0.055), rgba(168,85,247,0.065));
+            border: 1px solid rgba(120,140,255,0.12);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.16), inset 0 1px 0 rgba(255,255,255,0.05);
+        }
+
+        .result-developer .developer-title {
+            font-size: 1.35rem;
+            font-weight: 900;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: #ffffff;
+            margin-bottom: 16px;
+            text-shadow: 0 0 18px rgba(168,85,247,.25);
+        }
+
+        .result-developer .social-links {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .result-developer .social-link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            min-height: 64px;
+            padding: 12px 14px;
+            border: 1px solid rgba(120,140,255,0.18);
+            border-radius: 16px;
+            background: rgba(255,255,255,0.035);
+            color: #f4f7ff;
+            text-decoration: none;
+            font-size: 0.96rem;
+            font-weight: 800;
+            line-height: 1.2;
+            min-width: 0;
+            overflow: hidden;
+            transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease, background .22s ease;
+        }
+
+        .result-developer .social-link:hover {
+            transform: translateY(-3px);
+            border-color: rgba(168,85,247,.62);
+            background: rgba(120,140,255,.09);
+            box-shadow: 0 10px 28px rgba(79,140,247,.14);
+        }
+
+        .result-developer .social-link .social-icon {
+            font-size: 1.7rem;
+            line-height: 1;
+            filter: drop-shadow(0 0 8px rgba(255,255,255,.18));
+        }
+
+        .result-developer .social-link .social-name {
+            color: #c9d5ff;
+            font-weight: 900;
+            flex: 0 0 auto;
+        }
+
+        .result-developer .social-link > span:last-child {
+            min-width: 0;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        .result-developer .social-link.ig {
+            border-color: rgba(236,72,153,.20);
+        }
+
+        .result-developer .social-link.ig:hover {
+            border-color: rgba(236,72,153,.62);
+            box-shadow: 0 10px 28px rgba(236,72,153,.13);
+        }
+
+        .result-developer .social-link.tg {
+            border-color: rgba(79,140,247,.20);
+        }
+
+        .result-developer .social-link.tg:hover {
+            border-color: rgba(79,140,247,.65);
+            box-shadow: 0 10px 28px rgba(79,140,247,.15);
+        }
+
+        @media (max-width: 520px) {
+            .result-developer .social-links {
+                grid-template-columns: 1fr;
+            }
+
+            .result-developer .developer-title {
+                font-size: 1.2rem;
+            }
+
+            .result-developer .social-link {
+                min-height: 62px;
+                font-size: 0.94rem;
+                justify-content: flex-start;
+            }
+
+            .result-developer .social-link .social-icon {
+                font-size: 1.55rem;
+            }
+        }
+
+        .empty-developer {
+            width: 100%;
+            box-sizing: border-box;
+            margin-top: 8px;
+        }
+
+        .app-footer {
+            margin-top: 26px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.03);
+            display: flex;
+            justify-content: center;
+            gap: 20px 36px;
+            flex-wrap: wrap;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        .app-footer a {
+            color: var(--neon-purple);
+            text-decoration: none;
+            transition: color 0.2s;
+            font-weight: 500;
+            border-bottom: 1px solid transparent;
+        }
+
+        .app-footer a:hover {
+            color: var(--neon-blue);
+            border-bottom-color: var(--neon-blue);
+        }
+
+        .app-footer .footer-label {
+            color: var(--text-muted);
+            font-weight: 400;
+        }
+
+        @media (max-width: 700px) {
+            .app-container {
+                padding: 18px 14px 16px;
+                border-radius: 24px;
+            }
+            .logo-text {
+                font-size: 1.1rem;
+            }
+            .tab-btn {
+                font-size: 0.8rem;
+                padding: 10px 12px;
+            }
+            .search-bar input {
+                padding: 12px 16px;
+                font-size: 0.9rem;
+            }
+            .search-bar .search-btn {
+                padding: 12px 20px;
+                font-size: 0.85rem;
+            }
+            .results-card {
+                padding: 18px 14px;
+            }
+            .result-item .value {
+                font-size: 0.9rem;
+            }
+            .custom-context {
+                min-width: 180px;
+            }
+            .app-footer {
+                font-size: 0.7rem;
+                gap: 12px 20px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .app-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .tabs {
+                flex-direction: column;
+                gap: 4px;
+            }
+            .search-bar {
+                flex-direction: column;
+            }
+            .search-bar .search-btn {
+                justify-content: center;
+            }
+        }
+    
+        .premium-version {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            margin-top: 18px;
+            color: var(--text-muted);
+            font-size: .78rem;
+            letter-spacing: .08em;
+        }
+
+/* =========================================================
+   PREMIUM PROFESSIONAL UI — FINAL POLISH
+   ========================================================= */
+:root {
+    --bg-primary: #050711;
+    --bg-card: rgba(10, 15, 30, 0.92);
+    --text-primary: #f7f9ff;
+    --text-secondary: #aebbd6;
+    --text-muted: #71809d;
+    --premium-blue: #6aa7ff;
+    --premium-purple: #9b6cff;
+    --premium-cyan: #5ee7ff;
+    --premium-pink: #ff68b5;
+}
+
+html, body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif !important;
+}
+
+body {
+    background:
+        radial-gradient(circle at 12% 8%, rgba(84, 132, 255, .13), transparent 32%),
+        radial-gradient(circle at 88% 20%, rgba(155, 108, 255, .12), transparent 34%),
+        radial-gradient(circle at 50% 100%, rgba(94, 231, 255, .06), transparent 38%),
+        #050711 !important;
+    padding: 14px !important;
+}
+
+.app-container {
+    max-width: 940px !important;
+    border-radius: 30px !important;
+    padding: 28px 28px 24px !important;
+    background:
+        linear-gradient(145deg, rgba(15, 22, 43, .96), rgba(7, 11, 24, .94)) !important;
+    border: 1px solid rgba(130, 158, 255, .16) !important;
+    box-shadow:
+        0 28px 90px rgba(0,0,0,.62),
+        0 0 80px rgba(87,117,255,.07),
+        inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+.app-container::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    border-radius: inherit;
+    background: linear-gradient(115deg, transparent 25%, rgba(255,255,255,.025) 50%, transparent 75%);
+    opacity: .8;
+}
+
+.app-header {
+    padding-bottom: 20px !important;
+    margin-bottom: 22px !important;
+    border-bottom-color: rgba(148,163,255,.10) !important;
+}
+
+.logo-area {
+    gap: 12px !important;
+}
+
+.logo-icon {
+    font-size: 2.35rem !important;
+    filter: drop-shadow(0 0 20px rgba(106,167,255,.42)) !important;
+}
+
+.logo-text {
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    font-size: clamp(1.25rem, 4vw, 1.7rem) !important;
+    font-weight: 800 !important;
+    letter-spacing: -.45px !important;
+    text-shadow: 0 0 28px rgba(155,108,255,.18);
+}
+
+.logo-text span {
+    font-family: "Inter", sans-serif !important;
+    font-weight: 600 !important;
+    font-size: .78rem !important;
+    letter-spacing: .08em !important;
+}
+
+.tabs {
+    gap: 7px !important;
+    padding: 6px !important;
+    border-radius: 20px !important;
+    background: rgba(5,9,22,.72) !important;
+    border: 1px solid rgba(132,155,255,.12) !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 14px 35px rgba(0,0,0,.20) !important;
+}
+
+.tab-btn {
+    min-height: 72px !important;
+    border-radius: 16px !important;
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+}
+
+.tab-btn.active {
+    background: linear-gradient(135deg, rgba(77,124,255,.27), rgba(150,82,255,.27)) !important;
+    border: 1px solid rgba(126,154,255,.18) !important;
+    box-shadow:
+        0 12px 34px rgba(69,103,255,.16),
+        inset 0 1px 0 rgba(255,255,255,.09) !important;
+}
+
+.tab-btn .icon {
+    font-size: 2.25rem !important;
+}
+
+.search-bar {
+    gap: 12px !important;
+}
+
+.search-bar input {
+    min-height: 62px !important;
+    border-radius: 18px !important;
+    background: rgba(9,14,29,.82) !important;
+    border: 1px solid rgba(117,145,255,.25) !important;
+    color: #f7f9ff !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: 1rem !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.035),
+        0 10px 30px rgba(0,0,0,.16) !important;
+}
+
+.search-bar input:focus {
+    border-color: rgba(106,167,255,.78) !important;
+    box-shadow:
+        0 0 0 4px rgba(106,167,255,.08),
+        0 0 32px rgba(106,167,255,.13),
+        inset 0 1px 0 rgba(255,255,255,.05) !important;
+}
+
+.search-bar .search-btn {
+    min-height: 62px !important;
+    border-radius: 18px !important;
+    background: linear-gradient(100deg, #4f8cf7 0%, #746df5 48%, #a855f7 100%) !important;
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    font-size: 1.02rem !important;
+    font-weight: 800 !important;
+    letter-spacing: .02em !important;
+    box-shadow:
+        0 12px 34px rgba(89,103,255,.25),
+        inset 0 1px 0 rgba(255,255,255,.20) !important;
+}
+
+.results-card {
+    border-radius: 24px !important;
+    background:
+        linear-gradient(145deg, rgba(22,31,58,.88), rgba(12,18,37,.82)) !important;
+    border: 1px solid rgba(128,151,255,.16) !important;
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.055),
+        0 20px 55px rgba(0,0,0,.25),
+        0 0 45px rgba(82,111,255,.055) !important;
+}
+
+.results-card .empty-state {
+    padding: 46px 20px 30px !important;
+    gap: 18px !important;
+}
+
+.results-card .empty-state .big-icon {
+    font-size: 5.8rem !important;
+    filter:
+        drop-shadow(0 0 18px rgba(106,167,255,.18))
+        drop-shadow(0 0 34px rgba(155,108,255,.16))
+        saturate(1.18) !important;
+}
+
+.results-card .empty-state p {
+    max-width: 390px !important;
+    font-size: 1rem !important;
+    line-height: 1.7 !important;
+    color: #aebbd6 !important;
+}
+
+.result-developer {
+    margin-top: 24px !important;
+    padding: 24px 18px 20px !important;
+    border-radius: 22px !important;
+    background:
+        linear-gradient(145deg, rgba(34,43,79,.72), rgba(16,22,46,.82)) !important;
+    border: 1px solid rgba(126,151,255,.18) !important;
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.22),
+        inset 0 1px 0 rgba(255,255,255,.065) !important;
+}
+
+.result-developer .developer-title {
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    font-size: 1.55rem !important;
+    letter-spacing: .16em !important;
+    margin-bottom: 18px !important;
+    color: #fff !important;
+    text-shadow: 0 0 22px rgba(155,108,255,.25) !important;
+}
+
+.result-developer .social-links {
+    gap: 12px !important;
+}
+
+.result-developer .social-link {
+    min-height: 68px !important;
+    border-radius: 17px !important;
+    padding: 12px 16px !important;
+    background: rgba(9,14,30,.58) !important;
+    font-family: "Inter", sans-serif !important;
+    font-size: .94rem !important;
+    font-weight: 800 !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.035) !important;
+}
+
+.result-developer .social-link .social-icon {
+    font-size: 1.85rem !important;
+}
+
+.result-developer .social-link .social-name {
+    font-family: "Space Grotesk", "Inter", sans-serif !important;
+    color: #dce5ff !important;
+}
+
+.result-developer .social-link.ig {
+    border-color: rgba(255,104,181,.25) !important;
+    background: linear-gradient(135deg, rgba(255,104,181,.08), rgba(155,108,255,.06)) !important;
+}
+
+.result-developer .social-link.tg {
+    border-color: rgba(94,173,255,.25) !important;
+    background: linear-gradient(135deg, rgba(94,173,255,.08), rgba(91,92,255,.06)) !important;
+}
+
+.app-footer {
+    opacity: .8 !important;
+}
+
+.status-banner {
+    border-radius: 16px !important;
+    background: rgba(20,28,54,.74) !important;
+    border: 1px solid rgba(127,151,255,.13) !important;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 8px !important;
+        align-items: flex-start !important;
+    }
+
+    .app-container {
+        padding: 20px 14px 18px !important;
+        border-radius: 24px !important;
+    }
+
+    .logo-text {
+        font-size: 1.25rem !important;
+    }
+
+    .tab-btn {
+        min-height: 68px !important;
+        padding: 10px 8px !important;
+        font-size: .93rem !important;
+    }
+
+    .tab-btn .icon {
+        font-size: 2rem !important;
+    }
+
+    .search-bar input,
+    .search-bar .search-btn {
+        min-height: 58px !important;
+    }
+
+    .results-card {
+        padding: 20px 14px !important;
+        border-radius: 21px !important;
+    }
+
+    .results-card .empty-state .big-icon {
+        font-size: 5rem !important;
+    }
+
+    .result-developer {
+        padding: 21px 13px 16px !important;
+    }
+
+    .result-developer .developer-title {
+        font-size: 1.25rem !important;
+    }
+
+    .result-developer .social-links {
+        grid-template-columns: 1fr !important;
+    }
+
+    .result-developer .social-link {
+        min-height: 64px !important;
+        justify-content: flex-start !important;
+        font-size: .92rem !important;
+    }
+}
+
+@media (max-width: 390px) {
+    .logo-text {
+        font-size: 1.12rem !important;
+    }
+
+    .tab-btn {
+        font-size: .86rem !important;
+    }
+
+    .tab-btn .icon {
+        font-size: 1.75rem !important;
+    }
+
+    .result-developer .social-link {
+        font-size: .86rem !important;
+    }
+}
+
+
+/* =========================================================
+   U4X ELITE / PREMIUM VISUAL OVERHAUL
+   ========================================================= */
+
+:root {
+    --elite-bg: #04050b;
+    --elite-panel: rgba(11, 16, 32, .88);
+    --elite-panel-2: rgba(18, 25, 48, .72);
+    --elite-blue: #65a7ff;
+    --elite-violet: #a66cff;
+    --elite-cyan: #63e8ff;
+    --elite-gold: #ffd76a;
+    --elite-text: #f7f9ff;
+}
+
+body {
+    background:
+        radial-gradient(900px 500px at 50% -12%, rgba(96, 117, 255, .20), transparent 62%),
+        radial-gradient(650px 450px at -10% 35%, rgba(58, 155, 255, .13), transparent 62%),
+        radial-gradient(650px 450px at 110% 70%, rgba(176, 79, 255, .14), transparent 62%),
+        linear-gradient(180deg, #03040a 0%, #080b16 48%, #03040a 100%) !important;
+}
+
+.app-container {
+    background:
+        linear-gradient(145deg, rgba(19, 27, 53, .94), rgba(6, 9, 20, .97)) !important;
+    border: 1px solid rgba(137, 161, 255, .20) !important;
+    box-shadow:
+        0 35px 110px rgba(0,0,0,.72),
+        0 0 70px rgba(92,104,255,.09),
+        inset 0 1px 0 rgba(255,255,255,.09) !important;
+}
+
+.app-container::before {
+    background:
+        radial-gradient(circle at 18% 12%, rgba(101,167,255,.10), transparent 28%),
+        radial-gradient(circle at 82% 38%, rgba(166,108,255,.09), transparent 32%),
+        radial-gradient(circle at 50% 100%, rgba(99,232,255,.05), transparent 35%) !important;
+}
+
+.app-header {
+    border-bottom: 1px solid rgba(137,161,255,.12) !important;
+    padding-bottom: 20px !important;
+}
+
+.logo-area {
+    position: relative;
+}
+
+.logo-icon {
+    width: 58px !important;
+    height: 58px !important;
+    display: grid !important;
+    place-items: center !important;
+    border-radius: 18px !important;
+    font-size: 2rem !important;
+    background:
+        linear-gradient(145deg, rgba(255,215,106,.16), rgba(166,108,255,.12)) !important;
+    border: 1px solid rgba(255,215,106,.22) !important;
+    box-shadow:
+        0 0 30px rgba(255,215,106,.08),
+        inset 0 1px 0 rgba(255,255,255,.10) !important;
+}
+
+.logo-text {
+    font-family: "Space Grotesk", Inter, sans-serif !important;
+    font-size: clamp(1.28rem, 4.8vw, 1.72rem) !important;
+    letter-spacing: -.035em !important;
+    text-shadow: 0 0 30px rgba(101,167,255,.16) !important;
+}
+
+.logo-text span {
+    font-family: Inter, sans-serif !important;
+    letter-spacing: .13em !important;
+    font-weight: 800 !important;
+    color: #c8d5ff !important;
+}
+
+.elite-badge {
+    align-self: center;
+    padding: 7px 11px;
+    border-radius: 999px;
+    font: 800 .68rem/1 Inter, sans-serif;
+    letter-spacing: .12em;
+    color: #fff1b6;
+    background: linear-gradient(135deg, rgba(255,215,106,.14), rgba(166,108,255,.13));
+    border: 1px solid rgba(255,215,106,.28);
+    box-shadow: 0 0 22px rgba(255,215,106,.07), inset 0 1px 0 rgba(255,255,255,.08);
+}
+
+.premium-strip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin: -8px auto 22px;
+    width: fit-content;
+    max-width: 100%;
+    padding: 8px 15px;
+    border-radius: 999px;
+    color: #aebde0;
+    background: rgba(9,14,30,.68);
+    border: 1px solid rgba(117,145,255,.15);
+    box-shadow: 0 10px 28px rgba(0,0,0,.18), inset 0 1px 0 rgba(255,255,255,.04);
+    font: 600 .72rem/1.2 Inter, sans-serif;
+    letter-spacing: .04em;
+}
+
+.premium-strip strong {
+    color: #eef3ff;
+    letter-spacing: .10em;
+}
+
+.strip-dot {
+    color: #6878a2;
+}
+
+.tabs {
+    padding: 7px !important;
+    border-radius: 22px !important;
+    background: rgba(4,8,19,.62) !important;
+    border: 1px solid rgba(128,153,255,.16) !important;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.045), 0 18px 42px rgba(0,0,0,.22) !important;
+}
+
+.tab-btn {
+    min-height: 76px !important;
+    border-radius: 17px !important;
+    font-family: "Space Grotesk", Inter, sans-serif !important;
+    font-weight: 700 !important;
+    letter-spacing: -.01em !important;
+}
+
+.tab-btn .icon {
+    font-size: 2.45rem !important;
+    filter: drop-shadow(0 7px 16px rgba(101,167,255,.18)) !important;
+}
+
+.tab-btn.active {
+    background:
+        linear-gradient(105deg, rgba(73,119,246,.30), rgba(166,108,255,.30)) !important;
+    border: 1px solid rgba(142,164,255,.22) !important;
+    box-shadow:
+        0 12px 36px rgba(75,102,255,.18),
+        inset 0 1px 0 rgba(255,255,255,.11) !important;
+}
+
+.search-bar input {
+    min-height: 64px !important;
+    border-radius: 19px !important;
+    background: linear-gradient(145deg, rgba(7,12,27,.92), rgba(14,20,39,.80)) !important;
+    border: 1px solid rgba(109,145,255,.32) !important;
+    font-family: Inter, sans-serif !important;
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.20),
+        inset 0 1px 0 rgba(255,255,255,.045) !important;
+}
+
+.search-bar input::placeholder {
+    color: #657594 !important;
+}
+
+.search-bar input:focus {
+    border-color: rgba(99,232,255,.62) !important;
+    box-shadow:
+        0 0 0 4px rgba(99,232,255,.06),
+        0 0 35px rgba(99,232,255,.10),
+        inset 0 1px 0 rgba(255,255,255,.06) !important;
+}
+
+.search-bar .search-btn {
+    min-height: 64px !important;
+    border-radius: 19px !important;
+    background:
+        linear-gradient(100deg, #4b8df7 0%, #6e70f6 46%, #a557f5 100%) !important;
+    box-shadow:
+        0 15px 38px rgba(93,102,255,.27),
+        inset 0 1px 0 rgba(255,255,255,.22) !important;
+}
+
+.results-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 26px !important;
+    background:
+        radial-gradient(circle at 50% 22%, rgba(88,120,255,.075), transparent 38%),
+        linear-gradient(145deg, rgba(18,26,51,.90), rgba(8,13,28,.94)) !important;
+    border: 1px solid rgba(129,153,255,.18) !important;
+    box-shadow:
+        0 24px 65px rgba(0,0,0,.27),
+        inset 0 1px 0 rgba(255,255,255,.065) !important;
+}
+
+.results-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 12%;
+    right: 12%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(99,232,255,.42), rgba(166,108,255,.42), transparent);
+    opacity: .65;
+}
+
+.empty-state {
+    position: relative;
+}
+
+.empty-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    color: #c7d5f5;
+    background: rgba(86,108,180,.08);
+    border: 1px solid rgba(120,145,230,.14);
+    font: 800 .68rem/1 Inter, sans-serif;
+    letter-spacing: .11em;
+}
+
+.results-card .empty-state .big-icon {
+    font-size: 6.2rem !important;
+    filter:
+        drop-shadow(0 0 16px rgba(101,167,255,.20))
+        drop-shadow(0 0 38px rgba(166,108,255,.14))
+        saturate(1.35) !important;
+    animation: eliteIconFloat 3.6s ease-in-out infinite;
+}
+
+@keyframes eliteIconFloat {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(-6px) scale(1.035); }
+}
+
+.results-card .empty-state p {
+    color: #aab9d8 !important;
+    max-width: 420px !important;
+    line-height: 1.75 !important;
+}
+
+.result-developer {
+    margin-top: 26px !important;
+    padding: 26px 18px 20px !important;
+    border-radius: 24px !important;
+    background:
+        linear-gradient(145deg, rgba(28,38,73,.78), rgba(10,15,31,.86)) !important;
+    border: 1px solid rgba(140,160,255,.20) !important;
+    box-shadow:
+        0 22px 50px rgba(0,0,0,.26),
+        inset 0 1px 0 rgba(255,255,255,.075) !important;
+}
+
+.result-developer .developer-title {
+    font-family: "Space Grotesk", Inter, sans-serif !important;
+    font-size: clamp(1.25rem, 4vw, 1.55rem) !important;
+    letter-spacing: .18em !important;
+}
+
+.result-developer .developer-title::before {
+    content: "👑  ";
+}
+
+.result-developer .social-link {
+    min-height: 70px !important;
+    border-radius: 18px !important;
+    font-family: Inter, sans-serif !important;
+    background: rgba(7,12,27,.62) !important;
+}
+
+.result-developer .social-link .social-icon {
+    font-size: 2rem !important;
+}
+
+.result-developer .social-link .social-name {
+    font-family: "Space Grotesk", Inter, sans-serif !important;
+    font-size: 1rem !important;
+}
+
+.result-developer .social-link.ig {
+    background: linear-gradient(110deg, rgba(255,78,154,.10), rgba(166,108,255,.07), rgba(8,13,28,.58)) !important;
+}
+
+.result-developer .social-link.tg {
+    background: linear-gradient(110deg, rgba(66,170,255,.10), rgba(91,109,255,.07), rgba(8,13,28,.58)) !important;
+}
+
+.app-footer {
+    opacity: .82 !important;
+    font-family: Inter, sans-serif !important;
+}
+
+@media (max-width: 600px) {
+    body { padding: 7px !important; }
+    .app-container { padding: 18px 12px 16px !important; border-radius: 24px !important; }
+    .logo-icon { width: 52px !important; height: 52px !important; font-size: 1.75rem !important; }
+    .elite-badge { display: none; }
+    .premium-strip { font-size: .64rem; gap: 6px; padding: 7px 10px; }
+    .tab-btn { min-height: 72px !important; padding: 9px 6px !important; }
+    .tab-btn .icon { font-size: 2.15rem !important; }
+    .results-card .empty-state .big-icon { font-size: 5.6rem !important; }
+    .result-developer { padding: 24px 12px 17px !important; }
+    .result-developer .social-links { grid-template-columns: 1fr !important; }
+}
+
+@media (max-width: 390px) {
+    .premium-strip span:nth-last-child(-n+2) { display: none; }
+    .logo-text { font-size: 1.08rem !important; }
+}
+
+<style>
+/* ===== PREMIUM FRAME + FEATURE BANNERS ===== */
+.app-container {
+    border: 1px solid rgba(123, 154, 255, .32) !important;
+    outline: 1px solid rgba(168, 92, 255, .18) !important;
+    outline-offset: 5px;
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.68),
+        0 0 0 1px rgba(83,125,255,.10),
+        0 0 55px rgba(83,125,255,.10),
+        0 0 95px rgba(168,92,255,.07),
+        inset 0 1px 0 rgba(255,255,255,.10),
+        inset 0 0 0 1px rgba(117,145,255,.06) !important;
+}
+
+.app-container::after {
+    content: "";
+    position: absolute;
+    inset: 7px;
+    border-radius: 24px;
+    border: 1px solid rgba(126,153,255,.13);
+    background: linear-gradient(115deg, transparent 25%, rgba(255,255,255,.018) 50%, transparent 75%);
+    box-shadow: inset 0 0 24px rgba(88,121,255,.035);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.feature-banner {
+    width: min(100%, 470px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 10px;
+    padding: 11px 15px;
+    margin: 2px auto 8px;
+    border-radius: 18px;
+    border: 1px solid rgba(130,151,255,.30);
+    background: linear-gradient(120deg, rgba(18,28,60,.86), rgba(48,28,83,.78));
+    box-shadow:
+        inset 0 1px 0 rgba(255,255,255,.07),
+        0 0 0 1px rgba(90,121,255,.045),
+        0 12px 32px rgba(36,48,120,.14);
+    color: #dbe5ff;
+    font-family: "Space Grotesk", "Inter", sans-serif;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.feature-banner span {
+    white-space: nowrap;
+    text-shadow: 0 0 12px rgba(120,150,255,.18);
+}
+
+.feature-banner b {
+    color: #9b6cff;
+    font-weight: 900;
+}
+
+@media (max-width: 520px) {
+    body { padding: 12px 10px; }
+    .app-container {
+        border-radius: 24px !important;
+        outline-offset: 3px;
+        padding: 18px 14px 16px !important;
+    }
+    .app-container::after {
+        inset: 5px;
+        border-radius: 19px;
+    }
+    .feature-banner {
+        gap: 7px 8px;
+        padding: 10px 9px;
+        font-size: .72rem;
+        letter-spacing: .04em;
+    }
+}
+</style>
+
+</style>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+/* ===== OUTER PREMIUM WEBSITE FRAME ===== */
+html, body { position: relative; }
+body {
+    padding: 18px !important;
+    isolation: isolate;
+}
+
+/* Main outer frame — the whole website sits INSIDE this frame */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 8px;
+    border: 1px solid rgba(112, 143, 255, .42);
+    border-radius: 26px;
+    box-shadow:
+        0 0 0 1px rgba(168, 92, 255, .16),
+        0 0 22px rgba(72, 113, 255, .20),
+        0 0 55px rgba(168, 92, 255, .11),
+        inset 0 0 28px rgba(72, 113, 255, .045);
+    pointer-events: none;
+    z-index: 9998;
+}
+
+/* Inner hairline gives the premium double-frame effect */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 13px;
+    border: 1px solid rgba(255, 255, 255, .07);
+    border-radius: 21px;
+    box-shadow: inset 0 0 18px rgba(168, 92, 255, .035);
+    pointer-events: none;
+    z-index: 9997;
+}
+
+/* Four subtle corner accents */
+.app-container {
+    position: relative;
+    z-index: 1;
+}
+.app-container::marker { display: none; }
+
+@media (max-width: 600px) {
+    body { padding: 16px 14px !important; }
+    body::before {
+        inset: 6px;
+        border-radius: 22px;
+        box-shadow:
+            0 0 0 1px rgba(168,92,255,.13),
+            0 0 20px rgba(72,113,255,.16),
+            0 0 40px rgba(168,92,255,.08),
+            inset 0 0 20px rgba(72,113,255,.04);
+    }
+    body::after {
+        inset: 11px;
+        border-radius: 18px;
+    }
+}
+
+@media (max-width: 390px) {
+    body { padding: 14px 12px !important; }
+    body::before { inset: 5px; }
+    body::after { inset: 9px; }
+}
+</style>
+
+</head>
+<body>
+
+    <div class="app-container" id="app">
+        <header class="app-header">
+            <div class="logo-area">
+                <span class="logo-icon">👑</span>
+                <span class="logo-text">REHAN MALIK LOOCKUP U4X <span>PRO</span></span>
+                <span class="elite-badge">✨ ELITE</span>
+            </div>
+        </header>
+
+        <div class="premium-strip">
+            <span>⚡</span>
+            <strong>U4X PREMIUM</strong>
+            <span class="strip-dot">•</span>
+            <span>Fast Lookup</span>
+            <span class="strip-dot">•</span>
+            <span>🔒 Direct API</span>
+        </div>
+
+        <!-- ===== PROXY BAR HATAA DIYA – अब कहीं नहीं दिखेगा ===== -->
+
+        <div class="tabs" role="tablist">
+            <button class="tab-btn active" data-tab="phone" role="tab">
+                <span class="icon">📞</span> Number Lookup
+            </button>
+            <button class="tab-btn" data-tab="vehicle" role="tab">
+                <span class="icon">🚗</span> Vehicle Search
+            </button>
+        </div>
+
+        <section class="tab-content active" id="tab-phone" role="tabpanel">
+            <div class="search-bar">
+                <input type="text" id="phoneInput" placeholder="Enter 10-digit phone number" maxlength="10" autocomplete="off" spellcheck="false" />
+                <button class="search-btn" id="phoneSearchBtn">🔎 SEARCH</button>
+            </div>
+            <div class="results-card" id="phoneResults">
+                <div class="empty-state">
+                    <div class="empty-kicker">👑 REHAN PREMIUM LOOKUP</div>
+                    <div class="feature-banner" aria-label="Premium phone lookup features">
+                        <span>⚡ FAST</span><b>•</b><span>🔒 SECURE</span><b>•</b><span>✓ RELIABLE</span><b>•</b><span>✦ PREMIUM</span>
+                    </div>
+                    <div class="big-icon">📞</div>
+                    <p>Enter a phone number above or right-click any number in the vehicle results.</p>
+                </div>
+                    <div class="result-developer empty-developer">
+                        <div class="developer-title">Developer</div>
+                        <div class="social-links">
+                            <a class="social-link ig" href="https://www.instagram.com/rehan_u4x?igsh=MWRsZTR1anpjeHR0Yw==" target="_blank" rel="noopener noreferrer">
+                                <span class="social-icon">📸</span>
+                                <span class="social-name">Instagram</span>
+                                <span>@rehan_u4x</span>
+                            </a>
+                            <a class="social-link tg" href="https://t.me/LOGIC_HACKER" target="_blank" rel="noopener noreferrer">
+                                <span class="social-icon">✈️</span>
+                                <span class="social-name">Telegram</span>
+                                <span>@LOGIC_HACKER</span>
+                            </a>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
+        <section class="tab-content" id="tab-vehicle" role="tabpanel">
+            <div class="search-bar">
+                <input type="text" id="vehicleInput" placeholder="Enter Registration Number (e.g. UP80AB1234)" autocomplete="off" spellcheck="false" />
+                <button class="search-btn" id="vehicleSearchBtn">🔎 SEARCH</button>
+            </div>
+            <div class="results-card" id="vehicleResults">
+                <div class="empty-state">
+                    <div class="empty-kicker">👑 PREMIUM VEHICLE SEARCH</div>
+                    <div class="feature-banner" aria-label="Premium vehicle lookup features">
+                        <span>⚡ FAST</span><b>•</b><span>🔒 SECURE</span><b>•</b><span>✓ RELIABLE</span><b>•</b><span>✦ PREMIUM</span>
+                    </div>
+                    <div class="big-icon">🚘</div>
+                    <p>Enter a vehicle registration number above to fetch RC details.</p>
+                </div>
+                    <div class="result-developer empty-developer">
+                        <div class="developer-title">Developer</div>
+                        <div class="social-links">
+                            <a class="social-link ig" href="https://www.instagram.com/rehan_u4x?igsh=MWRsZTR1anpjeHR0Yw==" target="_blank" rel="noopener noreferrer">
+                                <span class="social-icon">📸</span>
+                                <span class="social-name">Instagram</span>
+                                <span>@rehan_u4x</span>
+                            </a>
+                            <a class="social-link tg" href="https://t.me/LOGIC_HACKER" target="_blank" rel="noopener noreferrer">
+                                <span class="social-icon">✈️</span>
+                                <span class="social-name">Telegram</span>
+                                <span>@LOGIC_HACKER</span>
+                            </a>
+                        </div>
+                    </div>
+            </div>
+        </section>
+</div>
+
+    <div class="custom-context" id="contextMenu">
+        <div class="ctx-item" id="ctxLookup">
+            <span class="ctx-icon">🔎</span>
+            Get Info via <strong>@LOGIC_HACKER</strong>
+            <span class="ctx-shortcut">⌘L</span>
+        </div>
+        <div class="ctx-divider"></div>
+        <div class="ctx-brand">
+            <span>LOGIC LOOCKUP U4X PRO</span>
+            <span>@LOGIC_HACKER</span>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-msg">Done</span>
+    </div>
+
+    <script>
+        (function() {
+            'use strict';
+
+            // =============================================================
+            //  1.  API ENDPOINTS
+            // =============================================================
+            const API = {
+                VEHICLE: 'https://vehicle-rc-ruddy.vercel.app/api',
+                PHONE: 'https://num-info-mu.vercel.app/api/phone'
+            };
+
+            // =============================================================
+            //  3.  UTILITY FUNCTIONS
+            // =============================================================
+            function maskInsuranceNumber(num) {
+                if (!num || num.length < 6) return num || 'N/A';
+                const first = num.slice(0, 4);
+                const last = num.slice(-2);
+                const middleLen = num.length - 6;
+                const middle = 'X'.repeat(Math.min(middleLen, 12));
+                return first + middle + last;
+            }
+
+            function isDateExpired(dateStr) {
+                if (!dateStr) return true;
+                let d = new Date(dateStr);
+                if (!isNaN(d)) return d < new Date();
+                const parts = dateStr.split('-');
+                if (parts.length === 3) {
+                    const monthMap = { 'Jan': 0, 'Feb': 1, 'Mar': 2, 'Apr': 3, 'May': 4, 'Jun': 5, 'Jul': 6, 'Aug': 7, 'Sep': 8,
+                        'Oct': 9, 'Nov': 10, 'Dec': 11 };
+                    let month = parseInt(parts[1]);
+                    if (isNaN(month)) {
+                        month = monthMap[parts[1].substring(0, 3)];
+                        if (month === undefined) return true;
+                    } else {
+                        month -= 1;
+                    }
+                    const day = parseInt(parts[0]);
+                    const year = parseInt(parts[2]);
+                    const d2 = new Date(year, month, day);
+                    if (!isNaN(d2)) return d2 < new Date();
+                }
+                return true;
+            }
+
+            function formatDate(dateStr) {
+                if (!dateStr) return 'N/A';
+                return dateStr;
+            }
+
+            function getValidityBadge(dateStr) {
+                if (!dateStr) return '<span class="badge expired">EXPIRED</span>';
+                const expired = isDateExpired(dateStr);
+                if (expired) {
+                    return '<span class="badge expired">⚠ EXPIRED</span>';
+                }
+                return '<span class="badge valid">✓ VALID</span>';
+            }
+
+            function showToast(message, type = 'info', duration = 3500) {
+                const toast = document.getElementById('toast');
+                const toastMsg = toast.querySelector('.toast-msg');
+                const toastIcon = toast.querySelector('.toast-icon');
+                toast.className = 'toast ' + type;
+                toastMsg.textContent = message;
+                const icons = {
+                    info: 'ℹ️',
+                    success: '✅',
+                    error: '❌',
+                    warning: '⚠️'
+                };
+                toastIcon.textContent = icons[type] || 'ℹ️';
+                toast.classList.add('show');
+                clearTimeout(toast._hideTimer);
+                toast._hideTimer = setTimeout(() => {
+                    toast.classList.remove('show');
+                }, duration);
+            }
+
+            function extractPhoneNumbers(text) {
+                if (!text) return [];
+                const matches = text.match(/\b\d{10}\b/g);
+                return matches ? [...new Set(matches)] : [];
+            }
+
+            function sanitizeInput(str) {
+                return str.trim().replace(/[^\w\s\-]/g, '');
+            }
+
+            function getValue(obj, keys) {
+                for (let key of keys) {
+                    if (obj && obj[key] !== undefined && obj[key] !== null && obj[key] !== '') {
+                        return obj[key];
+                    }
+                }
+                return null;
+            }
+
+            function extractVehicleDetails(details) {
+                return {
+                    ownerName: getValue(details, ['Owner Name', 'owner_name', 'ownerName', 'name', 'owner']) || 'N/A',
+                    fatherName: getValue(details, ['Father\'s Name', 'father_name', 'fatherName', 'fname']) || 'N/A',
+                    address: getValue(details, ['Address', 'address', 'addr']) || 'N/A',
+                    phone: getValue(details, ['Phone', 'phone', 'mobile', 'contact']) || 'N/A',
+                    makerModel: getValue(details, ['Maker Model', 'maker_model', 'model', 'vehicle_model']) || 'N/A',
+                    fuelType: getValue(details, ['Fuel Type', 'fuel_type', 'fuel']) || 'N/A',
+                    fuelNorms: getValue(details, ['Fuel Norms', 'fuel_norms', 'norms']) || 'N/A',
+                    vehicleClass: getValue(details, ['Vehicle Class', 'vehicle_class', 'class']) || 'N/A',
+                    regDate: getValue(details, ['Registration Date', 'registration_date', 'reg_date']) || 'N/A',
+                    rto: getValue(details, ['Registered RTO', 'registered_rto', 'rto']) || 'N/A',
+                    fitnessUpto: getValue(details, ['Fitness Upto', 'fitness_upto', 'fitness']) || null,
+                    insuranceCompany: getValue(details, ['Insurance Company', 'insurance_company', 'insurance']) || 'N/A',
+                    insuranceExpiry: getValue(details, ['Insurance Expiry', 'insurance_expiry', 'insurance_exp']) || null,
+                    insuranceNumber: getValue(details, ['Insurance No', 'insurance_no', 'insurance_number']) || null,
+                    taxUpto: getValue(details, ['Tax Upto', 'tax_upto', 'tax']) || null,
+                    pucUpto: getValue(details, ['PUC Upto', 'puc_upto', 'puc']) || null
+                };
+            }
+
+            // =============================================================
+            //  5.  API CALLS
+            // =============================================================
+            async function fetchVehicleData(rcNumber) {
+                const url = `${API.VEHICLE}?rc_number=${encodeURIComponent(rcNumber)}`;
+                console.log('🚗 Vehicle API (direct):', url);
+
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 30000);
+
+                try {
+                    const response = await fetch(url, {
+                        method: 'GET',
+                        headers: { 'Accept': 'application/json' },
+                        signal: controller.signal,
+                        cache: 'no-store'
+                    });
+
+                    clearTimeout(timeoutId);
+
+                    if (!response.ok) {
+                        throw new Error(`Vehicle API HTTP ${response.status}`);
+                    }
+
+                    const data = await response.json();
+                    console.log('✅ Vehicle API Response:', data);
+
+                    if (data && data.status === 'success' && data.details) {
+                        return data;
+                    }
+
+                    throw new Error(data?.message || 'Vehicle data not found');
+                } catch (err) {
+                    clearTimeout(timeoutId);
+
+                    if (err.name === 'AbortError') {
+                        throw new Error('Vehicle API timeout — server did not respond within 30 seconds.');
+                    }
+
+                    if (err instanceof TypeError) {
+                        throw new Error(
+                            'Vehicle API could not be reached from the browser. ' +
+                            'If this is a CORS error, enable CORS on vehicle-info-rajput.vercel.app.'
+                        );
+                    }
+
+                    throw err;
+                }
+            }
+
+            async function fetchPhoneData(phoneNumber) {
+                const url = `${API.PHONE}?num=${encodeURIComponent(phoneNumber)}`;
+                console.log('📞 Phone API (direct gateway):', url);
+
+                const controller = new AbortController();
+                const timeoutId = setTimeout(() => controller.abort(), 30000);
+
+                try {
+                    const response = await fetch(url, {
+                        method: 'GET',
+                        headers: { 'Accept': 'application/json' },
+                        signal: controller.signal,
+                        cache: 'no-store'
+                    });
+
+                    clearTimeout(timeoutId);
+
+                    if (!response.ok) {
+                        throw new Error(`Phone API HTTP ${response.status}`);
+                    }
+
+                    const data = await response.json();
+
+                    if (data && data.status === 'success' && data.results && data.results.length > 0) {
+                        return data;
+                    }
+
+                    throw new Error(data?.message || 'Number Not Found');
+                } catch (err) {
+                    clearTimeout(timeoutId);
+                    if (err.name === 'AbortError') {
+                        throw new Error('Number API timeout — server did not respond within 30 seconds.');
+                    }
+                    throw err;
+                }
+            }
+            // =============================================================
+            //  6.  COPY FUNCTION
+            // =============================================================
+            function copyAllInfo(container) {
+                const items = container.querySelectorAll('.result-item');
+                let text = '';
+                items.forEach(item => {
+                    const label = item.querySelector('.label')?.textContent?.trim() || '';
+                    const value = item.querySelector('.value')?.textContent?.trim() || '';
+                    if (label && value) {
+                        text += `${label}: ${value}\n`;
+                    }
+                });
+                const banner = container.querySelector('.status-banner');
+                if (banner) {
+                    const bannerText = banner.textContent.trim();
+                    text = bannerText + '\n\n' + text;
+                }
+                text += '\n---\nLOGIC LOOCKUP U4X PRO | ✈️ TG @LOGIC_HACKER | 📸 IG @rehan_u4x';
+
+                if (text.trim() === '') {
+                    showToast('No data to copy!', 'error');
+                    return;
+                }
+
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text).then(() => {
+                        showToast('📋 All info copied to clipboard!', 'success');
+                    }).catch(() => {
+                        fallbackCopy(text);
+                    });
+                } else {
+                    fallbackCopy(text);
+                }
+            }
+
+            function fallbackCopy(text) {
+                const textarea = document.createElement('textarea');
+                textarea.value = text;
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                try {
+                    document.execCommand('copy');
+                    showToast('📋 All info copied to clipboard!', 'success');
+                } catch (err) {
+                    showToast('Failed to copy. Please copy manually.', 'error');
+                }
+                document.body.removeChild(textarea);
+            }
+
+            // =============================================================
+            //  7.  RENDER FUNCTIONS
+            // =============================================================
+            function renderVehicleResults(apiResponse, errorMsg, isRetry = false) {
+                const container = document.getElementById('vehicleResults');
+                if (errorMsg) {
+                    container.innerHTML = `
+                        <div class="status-banner error">
+                            <span>❌</span> ${errorMsg}
+                            ${!isRetry ? `<button class="retry-btn" onclick="window._retryVehicle()">🔄 Retry</button>` : ''}
+                        </div>
+                        <div class="empty-state"><div class="big-icon">⚠️</div><p>${errorMsg}</p></div>
+                    `;
+                    return;
+                }
+                if (!apiResponse || apiResponse.status !== 'success') {
+                    container.innerHTML = `
+                        <div class="status-banner error"><span>❌</span> ${apiResponse?.message || 'Data Not Found'}</div>
+                        <div class="empty-state"><div class="big-icon">⚠️</div><p>${apiResponse?.message || 'No data found.'}</p></div>
+                    `;
+                    return;
+                }
+
+                const d = extractVehicleDetails(apiResponse.details || {});
+
+                let html = `
+                    <div class="status-banner success">
+                        <span>✅</span> DATA FOUND — ${d.ownerName}
+                        <span style="margin-left:auto;font-size:0.7rem;opacity:0.6;">RC: ${apiResponse.rc_number || ''}</span>
+                    </div>
+                    <div class="result-grid">
+                        <div class="result-item"><span class="label">👤 Owner Name</span><span class="value">${d.ownerName}</span></div>
+                        <div class="result-item"><span class="label">👤 Father's Name</span><span class="value">${d.fatherName}</span></div>
+                        <div class="result-item" style="grid-column:1/-1;"><span class="label">📍 Address</span><span class="value">${d.address}</span></div>
+                        <div class="result-item"><span class="label">📞 Phone</span><span class="value" data-phone="${d.phone !== 'N/A' ? d.phone : ''}">${d.phone}</span></div>
+                        <div class="result-item"><span class="label">🚘 Maker Model</span><span class="value">${d.makerModel}</span></div>
+                        <div class="result-item"><span class="label">⛽ Fuel Type</span><span class="value">${d.fuelType}</span></div>
+                        <div class="result-item"><span class="label">📊 Fuel Norms</span><span class="value">${d.fuelNorms}</span></div>
+                        <div class="result-item"><span class="label">🏷️ Vehicle Class</span><span class="value">${d.vehicleClass}</span></div>
+                        <div class="result-item"><span class="label">📅 Registration Date</span><span class="value">${formatDate(d.regDate)}</span></div>
+                        <div class="result-item"><span class="label">🏛️ Registered RTO</span><span class="value">${d.rto}</span></div>
+                        <div class="result-item"><span class="label">🔧 Fitness Upto</span><span class="value">${formatDate(d.fitnessUpto)} ${getValidityBadge(d.fitnessUpto)}</span></div>
+                        <div class="result-item">
+                            <span class="label">🛡️ Insurance</span>
+                            <span class="value" style="flex-direction:column;align-items:flex-start;gap:2px;">
+                                <span>${d.insuranceCompany}</span>
+                                <span style="font-size:0.85rem;color:var(--text-secondary);">Exp: ${formatDate(d.insuranceExpiry)} ${getValidityBadge(d.insuranceExpiry)}</span>
+                                <span style="font-size:0.8rem;color:var(--text-muted);font-family:var(--font-mono);">🔒 ${d.insuranceNumber ? maskInsuranceNumber(d.insuranceNumber) : 'N/A'}</span>
+                            </span>
+                        </div>
+                        <div class="result-item"><span class="label">💰 Tax Upto</span><span class="value">${formatDate(d.taxUpto)} ${getValidityBadge(d.taxUpto)}</span></div>
+                        <div class="result-item"><span class="label">🧪 PUC Upto</span><span class="value">${formatDate(d.pucUpto)} ${getValidityBadge(d.pucUpto)}</span></div>
+                    </div>
+                    <div style="margin-top:20px;padding-top:14px;border-top:1px solid rgba(255,255,255,0.04);">
+                        <button class="copy-all-btn" onclick="window._copyVehicleInfo()">📋 Copy All Info</button>
+                        <div class="result-developer">
+                            <div class="developer-title">Developer</div>
+                            <div class="social-links">
+                                <a class="social-link ig" href="https://www.instagram.com/rehan_u4x?igsh=MWRsZTR1anpjeHR0Yw==" target="_blank" rel="noopener noreferrer">
+                                    <span class="social-icon">📸</span>
+                                    <span class="social-name">Instagram</span>
+                                    <span>@rehan_u4x</span>
+                                </a>
+                                <a class="social-link tg" href="https://t.me/LOGIC_HACKER" target="_blank" rel="noopener noreferrer">
+                                    <span class="social-icon">✈️</span>
+                                    <span class="social-name">Telegram</span>
+                                    <span>@LOGIC_HACKER</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                container.innerHTML = html;
+                container.dataset.hasPhoneData = 'true';
+                window._copyVehicleInfo = function() { copyAllInfo(container); };
+            }
+
+            function renderPhoneResults(apiResponse, errorMsg, isRetry = false) {
+                const container = document.getElementById('phoneResults');
+
+                if (errorMsg) {
+                    container.innerHTML = `
+                        <div class="status-banner error">
+                            <span>❌</span> ${errorMsg}
+                            ${!isRetry ? `<button class="retry-btn" onclick="window._retryPhone()">🔄 Retry</button>` : ''}
+                        </div>
+                        <div class="empty-state"><div class="big-icon">📞</div><p>${errorMsg}</p></div>
+                    `;
+                    return;
+                }
+
+                if (!apiResponse || apiResponse.status !== 'success' || !apiResponse.results || apiResponse.results.length === 0) {
+                    container.innerHTML = `
+                        <div class="status-banner error"><span>❌</span> ${apiResponse?.message || 'Number Not Found'}</div>
+                        <div class="empty-state"><div class="big-icon">📞</div><p>${apiResponse?.message || 'No records found.'}</p></div>
+                    `;
+                    return;
+                }
+
+                const results = apiResponse.results;
+
+                const recordHtml = (record, index) => `
+                    <div class="phone-record" style="margin-top:${index === 0 ? '0' : '18px'};padding:16px;border:1px solid rgba(120,140,255,0.10);border-radius:14px;background:rgba(255,255,255,0.018);">
+                        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
+                            <strong style="font-size:0.95rem;color:var(--text-primary);">📋 Record ${index + 1}</strong>
+                            <span style="font-size:0.72rem;color:var(--text-muted);">${index + 1} / ${results.length}</span>
+                        </div>
+                        <div class="result-grid">
+                            <div class="result-item"><span class="label">📱 Mobile</span><span class="value">${record.mobile || 'N/A'}</span></div>
+                            <div class="result-item"><span class="label">👤 Name</span><span class="value">${record.name || 'N/A'}</span></div>
+                            <div class="result-item"><span class="label">👤 Father's Name</span><span class="value">${record.fname || 'N/A'}</span></div>
+                            <div class="result-item" style="grid-column:1/-1;"><span class="label">📍 Address</span><span class="value">${record.address || 'N/A'}</span></div>
+                            <div class="result-item"><span class="label">🔄 Circle</span><span class="value">${record.circle || 'N/A'}</span></div>
+                            <div class="result-item"><span class="label">📧 Email</span><span class="value">${record.email || 'N/A'}</span></div>
+                            <div class="result-item"><span class="label">🆔 ID</span><span class="value">${record.id || 'N/A'}</span></div>
+                            <div class="result-item"><span class="label">📞 Alternate</span><span class="value">${record.alt || 'N/A'}</span></div>
+                        </div>
+                    </div>
+                `;
+
+                let html = `
+                    <div class="status-banner success">
+                        <span>✅</span> SUBSCRIBER INFO FOUND
+                        <span style="margin-left:auto;font-size:0.7rem;opacity:0.7;">${results.length} record(s)</span>
+                    </div>
+                    ${results.map(recordHtml).join('')}
+                    <div style="margin-top:14px;padding:12px;background:rgba(79,140,247,0.04);border-radius:10px;border:1px solid rgba(79,140,247,0.06);font-size:0.8rem;color:var(--text-secondary);">
+                        📋 <strong>${results.length}</strong> ${results.length === 1 ? 'record' : 'records'} found. Showing all matches.
+                    </div>
+                    <div style="margin-top:20px;padding-top:14px;border-top:1px solid rgba(255,255,255,0.04);">
+                        <button class="copy-all-btn" onclick="window._copyPhoneInfo()">📋 Copy All Info</button>
+                        <div class="result-developer">
+                            <div class="developer-title">Developer</div>
+                            <div class="social-links">
+                                <a class="social-link ig" href="https://www.instagram.com/rehan_u4x?igsh=MWRsZTR1anpjeHR0Yw==" target="_blank" rel="noopener noreferrer">
+                                    <span class="social-icon">📸</span>
+                                    <span class="social-name">Instagram</span>
+                                    <span>@rehan_u4x</span>
+                                </a>
+                                <a class="social-link tg" href="https://t.me/LOGIC_HACKER" target="_blank" rel="noopener noreferrer">
+                                    <span class="social-icon">✈️</span>
+                                    <span class="social-name">Telegram</span>
+                                    <span>@LOGIC_HACKER</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                `;
+
+                container.innerHTML = html;
+
+                window._copyPhoneInfo = function() {
+                    copyAllInfo(container);
+                };
+            }
+
+            function setLoading(container, message = 'Fetching data...') {
+                container.innerHTML = `
+                    <div class="status-banner" style="border-color:rgba(79,140,247,0.10);">
+                        <span class="spinner"></span> ${message}
+                    </div>
+                    <div class="empty-state"><div class="big-icon">⏳</div><p>Please wait...</p></div>
+                `;
+            }
+
+            // =============================================================
+            //  8.  SEARCH HANDLERS
+            // =============================================================
+            let lastVehicleQuery = '';
+            let lastPhoneQuery = '';
+
+            async function handleVehicleSearch() {
+                const input = document.getElementById('vehicleInput').value.trim();
+                if (!input) { showToast('Please enter a registration number.', 'error'); return; }
+                const sanitized = sanitizeInput(input);
+                if (sanitized.length < 4) { showToast('Please enter a valid registration number.', 'error'); return; }
+
+                lastVehicleQuery = sanitized;
+                const container = document.getElementById('vehicleResults');
+                setLoading(container, '🔍 Fetching RC details...');
+                const btn = document.getElementById('vehicleSearchBtn');
+                btn.disabled = true;
+
+                try {
+                    const result = await fetchVehicleData(sanitized);
+                    state.vehicleData = result;
+                    renderVehicleResults(result);
+                    try { sessionStorage.setItem('rc_lookup_data', JSON.stringify(result)); } catch (_) {}
+                    showToast('✅ Vehicle data loaded!', 'success');
+                } catch (err) {
+                    state.vehicleData = null;
+                    renderVehicleResults(null, err.message || 'Data Not Found');
+                    showToast(err.message || 'Data Not Found', 'error');
+                } finally {
+                    btn.disabled = false;
+                }
+            }
+
+            async function handlePhoneSearch(phoneNumber) {
+                const input = phoneNumber || document.getElementById('phoneInput').value.trim();
+                if (!input) { showToast('Please enter a 10-digit phone number.', 'error'); return; }
+                const num = input.replace(/\D/g, '');
+                if (num.length !== 10) { showToast('Please enter a valid 10-digit phone number.', 'error'); return; }
+
+                lastPhoneQuery = num;
+                const container = document.getElementById('phoneResults');
+                setLoading(container, '📞 Fetching subscriber info...');
+                const btn = document.getElementById('phoneSearchBtn');
+                btn.disabled = true;
+
+                try {
+                    const result = await fetchPhoneData(num);
+                    state.phoneData = result;
+                    renderPhoneResults(result);
+                    showToast('✅ Subscriber info loaded!', 'success');
+                } catch (err) {
+                    state.phoneData = null;
+                    renderPhoneResults(null, err.message || 'Number not found');
+                    showToast(err.message || 'Number not found', 'error');
+                } finally {
+                    btn.disabled = false;
+                }
+            }
+
+            window._retryVehicle = function() { if (lastVehicleQuery) { document.getElementById('vehicleInput').value =
+                        lastVehicleQuery;
+                    handleVehicleSearch(); } };
+            window._retryPhone = function() { if (lastPhoneQuery) { document.getElementById('phoneInput').value =
+                        lastPhoneQuery;
+                    handlePhoneSearch(); } };
+
+            // =============================================================
+            //  9.  RIGHT-CLICK CONTEXT MENU
+            // =============================================================
+            let contextPhoneNumber = null;
+
+            function showContextMenu(e, phoneNumber) {
+                e.preventDefault();
+                contextPhoneNumber = phoneNumber;
+                const menu = document.getElementById('contextMenu');
+                let x = Math.min(e.clientX, window.innerWidth - 260);
+                let y = Math.min(e.clientY, window.innerHeight - 150);
+                menu.style.left = x + 'px';
+                menu.style.top = y + 'px';
+                menu.style.display = 'block';
+            }
+
+            function hideContextMenu() {
+                document.getElementById('contextMenu').style.display = 'none';
+                contextPhoneNumber = null;
+            }
+
+            function handleContextLookup() {
+                if (contextPhoneNumber) {
+                    switchTab('phone');
+                    document.getElementById('phoneInput').value = contextPhoneNumber;
+                    handlePhoneSearch(contextPhoneNumber);
+                    hideContextMenu();
+                    showToast(`🔎 Looking up ${contextPhoneNumber}...`, 'info');
+                } else {
+                    hideContextMenu();
+                    showToast('No phone number detected.', 'error');
+                }
+            }
+
+            document.addEventListener('contextmenu', function(e) {
+                const container = document.getElementById('vehicleResults');
+                let target = e.target;
+                let phoneNumber = null;
+                if (container.contains(target)) {
+                    let el = target;
+                    while (el && el !== container) {
+                        if (el.dataset && el.dataset.phone) {
+                            const val = el.dataset.phone;
+                            if (val && val.length === 10) { phoneNumber = val; break; }
+                        }
+                        const text = el.textContent || '';
+                        const numbers = extractPhoneNumbers(text);
+                        if (numbers.length > 0) { phoneNumber = numbers[0]; break; }
+                        el = el.parentElement;
+                    }
+                    if (phoneNumber && phoneNumber.length === 10) { showContextMenu(e, phoneNumber); return; }
+                }
+                hideContextMenu();
+            });
+
+            document.addEventListener('click', function(e) {
+                const menu = document.getElementById('contextMenu');
+                if (!menu.contains(e.target)) hideContextMenu();
+            });
+            document.getElementById('ctxLookup').addEventListener('click', handleContextLookup);
+
+            document.addEventListener('keydown', function(e) {
+                if ((e.ctrlKey || e.metaKey) && e.key === 'l') {
+                    e.preventDefault();
+                    const menu = document.getElementById('contextMenu');
+                    if (menu.style.display === 'block') { handleContextLookup(); return; }
+                    if (state.vehicleData && state.vehicleData.details) {
+                        const phone = state.vehicleData.details['Phone'] || state.vehicleData.details['phone'];
+                        if (phone && phone !== 'N/A' && phone.length === 10) {
+                            switchTab('phone');
+                            document.getElementById('phoneInput').value = phone;
+                            handlePhoneSearch(phone);
+                            showToast(`🔎 Looking up ${phone}...`, 'info');
+                        } else { showToast('No valid phone number.', 'error'); }
+                    } else { showToast('No phone number available. Search a vehicle first.', 'error'); }
+                }
+            });
+
+            // =============================================================
+            //  10. TAB SWITCHING
+            // =============================================================
+            function switchTab(tabId) {
+                state.currentTab = tabId;
+                document.querySelectorAll('.tab-btn').forEach(btn => {
+                    const isActive = btn.dataset.tab === tabId;
+                    btn.classList.toggle('active', isActive);
+                });
+                document.querySelectorAll('.tab-content').forEach(content => {
+                    content.classList.toggle('active', content.id === 'tab-' + tabId);
+                });
+                setTimeout(() => {
+                    const input = tabId === 'vehicle' ? document.getElementById('vehicleInput') : document
+                        .getElementById('phoneInput');
+                    if (input) input.focus();
+                }, 50);
+                hideContextMenu();
+            }
+
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.addEventListener('click', function() { switchTab(this.dataset.tab); });
+            });
+
+            // =============================================================
+            //  11. EVENT BINDINGS
+            // =============================================================
+            document.getElementById('vehicleSearchBtn').addEventListener('click', handleVehicleSearch);
+            document.getElementById('vehicleInput').addEventListener('keydown', function(e) {
+                if (e.key === 'Enter') { e.preventDefault();
+                    handleVehicleSearch(); }
+            });
+
+            document.getElementById('phoneSearchBtn').addEventListener('click', function() { handlePhoneSearch(); });
+            document.getElementById('phoneInput').addEventListener('keydown', function(e) {
+                if (e.key === 'Enter') { e.preventDefault();
+                    handlePhoneSearch(); }
+            });
+
+            // Phone number detection in vehicle results
+            const observer = new MutationObserver(function() {
+                const container = document.getElementById('vehicleResults');
+                const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
+                let node;
+                const toReplace = [];
+                while (node = walker.nextNode()) {
+                    const text = node.textContent || '';
+                    const numbers = extractPhoneNumbers(text);
+                    if (numbers.length > 0) {
+                        const parent = node.parentNode;
+                        if (parent && parent.tagName !== 'SCRIPT' && !parent.dataset.phone && !parent.closest(
+                                '[data-phone]')) {
+                            toReplace.push({ node, text, numbers });
+                        }
+                    }
+                }
+                toReplace.forEach(({ node, text, numbers }) => {
+                    const parent = node.parentNode;
+                    if (parent) {
+                        const span = document.createElement('span');
+                        span.textContent = text;
+                        span.dataset.phone = numbers[0];
+                        span.style.cursor = 'context-menu';
+                        span.style.borderBottom = '1px dashed rgba(79,140,247,0.2)';
+                        span.style.padding = '0 2px';
+                        parent.replaceChild(span, node);
+                    }
+                });
+            });
+            observer.observe(document.getElementById('vehicleResults'), { childList: true, subtree: true,
+                characterData: true });
+
+            document.getElementById('contextMenu').addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (e.target.closest('.ctx-item'))
+                    handleContextLookup(); }
+                if (e.key === 'Escape') hideContextMenu();
+            });
+
+            // =============================================================
+            //  12. STATE & INIT
+            // =============================================================
+            const state = {
+                currentTab: 'phone',
+                vehicleData: null,
+                phoneData: null
+            };
+
+            (function init() {
+                try {
+                    const stored = sessionStorage.getItem('rc_lookup_data');
+                    if (stored) {
+                        const parsed = JSON.parse(stored);
+                        if (parsed && parsed.details) {
+                            state.vehicleData = parsed;
+                            renderVehicleResults(parsed);
+                        }
+                    }
+                } catch (_) {}
+
+                switchTab('phone');
+                setTimeout(() => document.getElementById('phoneInput').focus(), 100);
+
+                console.log('🔍 REHAN MALIK LOOCKUP U4X PRO v6.2 — Premium direct API mode');
+                console.log('🚗 Vehicle: direct API request (no proxy)');
+                console.log('💡 Tool is ready. No proxy visible in UI.');
+                console.log('👨‍💻 Developer: 📸 Insta @rehan_u4x | ✈️ Telegram @LOGIC_HACKER');
+
+                setTimeout(() => {
+                    showToast('🚀 Ready!', 'success', 4000);
+                }, 600);
+            })();
+
+        })();
+    </script>
+
+</body>
+</html>
+<style>
+/* =========================================================
+   LUXURY PREMIUM OUTER FRAME — BORDER ONLY
+   ========================================================= */
+.app-container {
+    border: 2px solid transparent !important;
+    background:
+        linear-gradient(145deg, rgba(15,22,43,.97), rgba(7,11,24,.96)) padding-box,
+        linear-gradient(125deg,
+            rgba(94,231,255,.95) 0%,
+            rgba(106,167,255,.82) 22%,
+            rgba(155,108,255,.95) 52%,
+            rgba(255,104,181,.72) 78%,
+            rgba(94,231,255,.95) 100%) border-box !important;
+    box-shadow:
+        0 0 0 1px rgba(94,231,255,.16),
+        0 0 18px rgba(94,231,255,.13),
+        0 0 38px rgba(155,108,255,.12),
+        0 28px 90px rgba(0,0,0,.65),
+        inset 0 1px 0 rgba(255,255,255,.10) !important;
+}
+
+/* Elegant inner hairline */
+.app-container::after {
+    content: "" !important;
+    position: absolute !important;
+    inset: 7px !important;
+    pointer-events: none !important;
+    border: 1px solid rgba(255,255,255,.075) !important;
+    border-radius: 24px !important;
+    background: linear-gradient(120deg,
+        rgba(94,231,255,.06),
+        transparent 25%,
+        transparent 70%,
+        rgba(255,104,181,.045)) !important;
+    opacity: 1 !important;
+    box-shadow: inset 0 0 22px rgba(94,231,255,.025) !important;
+    z-index: 0 !important;
+}
+
+/* Tiny premium corner accents */
+.app-container::before {
+    background:
+        linear-gradient(90deg, rgba(94,231,255,.55), transparent 22%) top left / 170px 1px no-repeat,
+        linear-gradient(90deg, transparent 78%, rgba(255,104,181,.48)) top right / 170px 1px no-repeat,
+        linear-gradient(0deg, rgba(94,231,255,.38), transparent 22%) bottom left / 1px 170px no-repeat,
+        linear-gradient(0deg, transparent 78%, rgba(255,104,181,.34)) bottom right / 1px 170px no-repeat,
+        radial-gradient(circle at 30% 40%, rgba(79,140,247,.035) 0%, transparent 60%),
+        radial-gradient(circle at 70% 60%, rgba(168,85,247,.035) 0%, transparent 60%) !important;
+    opacity: 1 !important;
+}
+
+@media (max-width: 600px) {
+    body { padding: 8px !important; }
+    .app-container {
+        border-width: 2px !important;
+        border-radius: 25px !important;
+        padding: 22px 18px 20px !important;
+        box-shadow:
+            0 0 0 1px rgba(94,231,255,.13),
+            0 0 15px rgba(94,231,255,.12),
+            0 0 28px rgba(155,108,255,.10),
+            0 20px 55px rgba(0,0,0,.60),
+            inset 0 1px 0 rgba(255,255,255,.09) !important;
+    }
+    .app-container::after { inset: 5px !important; border-radius: 20px !important; }
+}
+</style>
